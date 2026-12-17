@@ -1,0 +1,25 @@
+{
+  "model_path": "C:\\Users\\chira\\Downloads\\Alzheimers_3D_CNN\\models\\alzheimers_3d_cnn.keras",
+  "volume_shape": [
+    48,
+    48,
+    48
+  ],
+  "normalization": "zscore_minmax",
+  "class_names": [
+    "Non-Demented",
+    "Very Mild Demented",
+    "Mild Demented",
+    "Moderate Demented"
+  ],
+  "base_filters": 16,
+  "batch_size": 4,
+  "epochs_completed": 12,
+  "train_samples": 13,
+  "val_samples": 4,
+  "test_samples": 4,
+  "train_patients": 13,
+  "val_patients": 4,
+  "test_patients": 4,
+  "trained_at_utc": "2026-12-17T16:35:43.222594+00:00"
+}

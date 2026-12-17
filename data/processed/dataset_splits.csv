@@ -1,0 +1,22 @@
+filepath,scan_id,patient_id,cdr,label_name,label,split
+C:\Users\chira\Downloads\Alzheimers_3D_CNN\data\processed\nifti\Non-Demented\OAS1_0044_MR1.nii.gz,OAS1_0044_MR1,OAS1_0044,0.0,Non-Demented,0,train
+C:\Users\chira\Downloads\Alzheimers_3D_CNN\data\processed\nifti\Very Mild Demented\OAS1_0046_MR1.nii.gz,OAS1_0046_MR1,OAS1_0046,0.5,Very Mild Demented,1,test
+C:\Users\chira\Downloads\Alzheimers_3D_CNN\data\processed\nifti\Mild Demented\OAS1_0052_MR1.nii.gz,OAS1_0052_MR1,OAS1_0052,1.0,Mild Demented,2,train
+C:\Users\chira\Downloads\Alzheimers_3D_CNN\data\processed\nifti\Mild Demented\OAS1_0053_MR1.nii.gz,OAS1_0053_MR1,OAS1_0053,1.0,Mild Demented,2,train
+C:\Users\chira\Downloads\Alzheimers_3D_CNN\data\processed\nifti\Mild Demented\OAS1_0056_MR1.nii.gz,OAS1_0056_MR1,OAS1_0056,1.0,Mild Demented,2,val
+C:\Users\chira\Downloads\Alzheimers_3D_CNN\data\processed\nifti\Non-Demented\OAS1_0058_MR1.nii.gz,OAS1_0058_MR1,OAS1_0058,0.0,Non-Demented,0,test
+C:\Users\chira\Downloads\Alzheimers_3D_CNN\data\processed\nifti\Very Mild Demented\OAS1_0060_MR1.nii.gz,OAS1_0060_MR1,OAS1_0060,0.5,Very Mild Demented,1,val
+C:\Users\chira\Downloads\Alzheimers_3D_CNN\data\processed\nifti\Non-Demented\OAS1_0062_MR1.nii.gz,OAS1_0062_MR1,OAS1_0062,0.0,Non-Demented,0,train
+C:\Users\chira\Downloads\Alzheimers_3D_CNN\data\processed\nifti\Non-Demented\OAS1_0064_MR1.nii.gz,OAS1_0064_MR1,OAS1_0064,0.0,Non-Demented,0,train
+C:\Users\chira\Downloads\Alzheimers_3D_CNN\data\processed\nifti\Non-Demented\OAS1_0065_MR1.nii.gz,OAS1_0065_MR1,OAS1_0065,0.0,Non-Demented,0,val
+C:\Users\chira\Downloads\Alzheimers_3D_CNN\data\processed\nifti\Very Mild Demented\OAS1_0066_MR1.nii.gz,OAS1_0066_MR1,OAS1_0066,0.5,Very Mild Demented,1,train
+C:\Users\chira\Downloads\Alzheimers_3D_CNN\data\processed\nifti\Mild Demented\OAS1_0067_MR1.nii.gz,OAS1_0067_MR1,OAS1_0067,1.0,Mild Demented,2,test
+C:\Users\chira\Downloads\Alzheimers_3D_CNN\data\processed\nifti\Non-Demented\OAS1_0068_MR1.nii.gz,OAS1_0068_MR1,OAS1_0068,0.0,Non-Demented,0,train
+C:\Users\chira\Downloads\Alzheimers_3D_CNN\data\processed\nifti\Non-Demented\OAS1_0069_MR1.nii.gz,OAS1_0069_MR1,OAS1_0069,0.0,Non-Demented,0,train
+C:\Users\chira\Downloads\Alzheimers_3D_CNN\data\processed\nifti\Non-Demented\OAS1_0070_MR1.nii.gz,OAS1_0070_MR1,OAS1_0070,0.0,Non-Demented,0,train
+C:\Users\chira\Downloads\Alzheimers_3D_CNN\data\processed\nifti\Non-Demented\OAS1_0071_MR1.nii.gz,OAS1_0071_MR1,OAS1_0071,0.0,Non-Demented,0,test
+C:\Users\chira\Downloads\Alzheimers_3D_CNN\data\processed\nifti\Non-Demented\OAS1_0072_MR1.nii.gz,OAS1_0072_MR1,OAS1_0072,0.0,Non-Demented,0,train
+C:\Users\chira\Downloads\Alzheimers_3D_CNN\data\processed\nifti\Mild Demented\OAS1_0073_MR1.nii.gz,OAS1_0073_MR1,OAS1_0073,1.0,Mild Demented,2,train
+C:\Users\chira\Downloads\Alzheimers_3D_CNN\data\processed\nifti\Non-Demented\OAS1_0074_MR1.nii.gz,OAS1_0074_MR1,OAS1_0074,0.0,Non-Demented,0,train
+C:\Users\chira\Downloads\Alzheimers_3D_CNN\data\processed\nifti\Non-Demented\OAS1_0075_MR1.nii.gz,OAS1_0075_MR1,OAS1_0075,0.0,Non-Demented,0,val
+C:\Users\chira\Downloads\Alzheimers_3D_CNN\data\processed\nifti\Non-Demented\OAS1_0078_MR1.nii.gz,OAS1_0078_MR1,OAS1_0078,0.0,Non-Demented,0,train

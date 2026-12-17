@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# IDE & OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Raw & cached MRI datasets (too large for GitHub)
+data/raw/
+data/oasis_cross-sectional.xlsx
+data/oasis_cross-sectional*.csv
+data/processed/cache/
+data/processed/nifti/
+data/processed/*.npy
+data/processed/*.npz
+data/processed/dataset_manifest.csv
